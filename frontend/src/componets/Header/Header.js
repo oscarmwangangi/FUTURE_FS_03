@@ -13,7 +13,12 @@ function Header() {
                     <div className="text-2xl font-semibold text-pink-600">
                         <h1>Dream Fabrics</h1>
                     </div>
-
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/oscarmwangangi/FUTURE_FS_03.git
+git push -u origin main
                     {/* Navigation Links */}
                     <ul className="flex space-x-8">
                         <NavLink to="/" label="HOME" />
